@@ -1,0 +1,24 @@
+{
+  "name": "표대리의 인생곡 찾기",
+  "short_name": "표대리 인생곡",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0e12",
+  "theme_color": "#101114",
+  "description": "표대리의 인생곡 찾기 음악 월드컵",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
